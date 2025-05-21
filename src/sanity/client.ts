@@ -1,4 +1,5 @@
 import { createClient } from "next-sanity";
+import imageUrlBuider from "@sanity/image-url";
 
 import {
   dataset,
@@ -15,3 +16,9 @@ export const client = createClient({
   perspective: "published",
   token,
 });
+
+const builder = imageUrlBuider(client);
+
+export function urlFor(source: any) {
+  return builder.image(source).auto("format").fit("max");
+}
