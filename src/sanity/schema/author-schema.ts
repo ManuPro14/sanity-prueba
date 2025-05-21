@@ -12,14 +12,6 @@ export const authorSchema = defineType({
     },
     // TODO: Add image field
     {
-      name: "image",
-      title: "Image",
-      type: "image",
-      options: {
-        hotspot: true,
-      },
-    },
-    {
       name: "bio",
       title: "Bio",
       type: "text",
